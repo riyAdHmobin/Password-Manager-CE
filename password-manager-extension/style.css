@@ -1,0 +1,25 @@
+body{
+    font-family: Arial;
+    width:300px;
+    padding:10px;
+}
+
+.row{
+    display:flex;
+    gap:5px;
+}
+
+input{
+    flex:1;
+    padding:6px;
+}
+
+button{
+    padding:6px;
+    cursor:pointer;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
